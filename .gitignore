@@ -1,0 +1,6 @@
+__pycache__/
+stego/__pycache__/
+data/
+*.avi
+*.png
+venv/
